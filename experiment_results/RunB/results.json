@@ -1,0 +1,303 @@
+{
+  "config": {
+    "DATA_ROOT": "/kaggle/input/datasets/swoyam2609/fresh-and-stale-classification",
+    "OUT": "/kaggle/working/run",
+    "PROTOCOL": "paper",
+    "BACKBONE": "resnet152v2",
+    "IMG_SIZE": 224,
+    "WEIGHTS": "imagenet",
+    "BASELINE": false,
+    "WEIGHTING": "uncertainty",
+    "ALPHA": 0.5,
+    "FILM": true,
+    "BATCH": 32,
+    "HEAD_EPOCHS": 3,
+    "FT_EPOCHS": 20,
+    "UNFREEZE_FRAC": 0.5,
+    "HEAD_LR": 0.001,
+    "FT_LR": 0.0001,
+    "WEIGHT_DECAY": 0.0001,
+    "LABEL_SMOOTHING": 0.05,
+    "PATIENCE": 5,
+    "TTA": true,
+    "SEED": 42,
+    "MAX_PER_CLASS": 0,
+    "FAST": false,
+    "CACHE": true
+  },
+  "T_fruit": 0.5753579319756115,
+  "T_rotten": 1.8808599189347355,
+  "threshold": 0.45000000000000007,
+  "test_default": {
+    "n": 3039,
+    "fruit_acc": 0.9973675551168147,
+    "freshness_acc": 0.9967094438960185,
+    "joint_acc": 0.9944060546232313,
+    "mean_of_two_acc": 0.9970384995064165,
+    "fruit_macro_f1": 0.9963080715750112,
+    "freshness_macro_f1": 0.9967064907816421,
+    "freshness_auc": 0.9997780738719262,
+    "fresh_recall": 0.994583615436696,
+    "rotten_recall": 0.998719590268886,
+    "fruit_ece": 0.024728274210066573,
+    "freshness_ece": 0.003221407498368822,
+    "per_fruit_freshness_acc": {
+      "apple": 1.0,
+      "banana": 1.0,
+      "bittergourd": 1.0,
+      "capsicum": 1.0,
+      "cucumber": 0.9907834101382489,
+      "okra": 0.9957446808510638,
+      "orange": 1.0,
+      "potato": 0.9764309764309764,
+      "tomato": 1.0
+    },
+    "fruit_confusion": [
+      [
+        450,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        450,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        205,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        283,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        215,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        230,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        450,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        297,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        451
+      ]
+    ],
+    "freshness_confusion_[fresh,rotten]": [
+      [
+        1469,
+        8
+      ],
+      [
+        2,
+        1560
+      ]
+    ]
+  },
+  "test_calibrated": {
+    "n": 3039,
+    "fruit_acc": 0.9973675551168147,
+    "freshness_acc": 0.9960513326752222,
+    "joint_acc": 0.993747943402435,
+    "mean_of_two_acc": 0.9967094438960185,
+    "fruit_macro_f1": 0.9963080715750112,
+    "freshness_macro_f1": 0.9960476313099391,
+    "freshness_auc": 0.9997780738719261,
+    "fresh_recall": 0.99322951929587,
+    "rotten_recall": 0.998719590268886,
+    "fruit_ece": 0.002397392230741562,
+    "freshness_ece": 0.003911827770884612,
+    "per_fruit_freshness_acc": {
+      "apple": 1.0,
+      "banana": 1.0,
+      "bittergourd": 1.0,
+      "capsicum": 1.0,
+      "cucumber": 0.9907834101382489,
+      "okra": 0.9957446808510638,
+      "orange": 1.0,
+      "potato": 0.9696969696969697,
+      "tomato": 1.0
+    },
+    "fruit_confusion": [
+      [
+        450,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        450,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        205,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        283,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        215,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        230,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        450,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        297,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        451
+      ]
+    ],
+    "freshness_confusion_[fresh,rotten]": [
+      [
+        1467,
+        10
+      ],
+      [
+        2,
+        1560
+      ]
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fruits": [
+    "apple",
+    "banana",
+    "bittergourd",
+    "capsicum",
+    "cucumber",
+    "okra",
+    "orange",
+    "potato",
+    "tomato"
+  ],
+  "img_size": 224,
+  "backbone": "resnet152v2",
+  "T_fruit": 0.5753579319756115,
+  "T_rotten": 1.8808599189347355,
+  "threshold": 0.6500000000000001,
+  "output": "rotten = P(rotten); fresh if below threshold"
+}
